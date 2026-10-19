@@ -7,7 +7,43 @@
     Title="maui_quizzes">
 
     <ShellContent
-        ContentTemplate="{DataTemplate views:MainPage}"
-        Route="MainPage" />
+         ContentTemplate="{DataTemplate views:SignInPage}"
+         Shell.FlyoutItemIsVisible="False"
+         Shell.FlyoutBehavior="Disabled"
+         Route="SignInPage" />
+
+    <ShellContent
+        ContentTemplate="{DataTemplate views:TakeQuizPage}"
+        Route="TakeQuizPage"
+        Icon="play.png"
+        Title="Dołącz do quizu" />
+
+    <ShellContent
+        ContentTemplate="{DataTemplate views:SignUpPage}"
+        Shell.FlyoutItemIsVisible="False"
+        Shell.FlyoutBehavior="Disabled"
+        Route="SignUpPage" />
+
+    <ShellContent
+        ContentTemplate="{DataTemplate views:YourQuizzesPage}"
+        Route="YourQuizzesPage"
+        Icon="list_collapse.png"
+        Title="Twoje quizy" />
+    
+    <ShellContent
+        ContentTemplate="{DataTemplate views:CreateQuizPage}"
+        Shell.FlyoutItemIsVisible="False"
+        Route="CreateQuizPage" />
+
+    <ShellContent
+        ContentTemplate="{DataTemplate views:QuizSessionPage}"
+        Shell.FlyoutItemIsVisible="False"
+        Route="QuizSessionPage" />
+
+    <ShellContent
+        ContentTemplate="{DataTemplate views:UserSettingsPage}"
+        Route="UserSettingsPage"
+        Icon="settings.png"
+        Title="Ustawienia" />
 
 </Shell>

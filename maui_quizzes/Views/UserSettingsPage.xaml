@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="maui_quizzes.Views.UserSettingsPage">
+    <VerticalStackLayout
+        Padding="40">
+        
+        <Border 
+            Stroke="Black"
+            StrokeThickness="1"
+            StrokeShape="RoundRectangle 12"
+            Padding="20">
+
+            <Grid
+                RowSpacing="20"
+                ColumnSpacing="10"
+                RowDefinitions="*,*"
+                ColumnDefinitions="*, Auto">
+
+                <Entry 
+                    Grid.Column="0"
+                    Grid.Row="0"
+                    Placeholder="Nowa nazwa użytkownika" />
+
+                <Button 
+                    Grid.Column="1"
+                    Grid.Row="0"
+                    Padding="20,0,20,0"
+                    TextColor="Black"
+                    BackgroundColor="LightGray"
+                    Text="Zmień" />
+
+                <Entry 
+                    Grid.Column="0"
+                    Grid.Row="1"
+                    Placeholder="Nowe hasło" />
+
+                <Button 
+                    Grid.Column="1"
+                    Grid.Row="1"
+                    Padding="20,0,20,0"
+                    TextColor="Black"
+                    BackgroundColor="LightGray"
+                    Text="Zmień" />         
+            </Grid>
+        </Border>
+    </VerticalStackLayout>
+</ContentPage>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="maui_quizzes.Views.SignUpPage">
+    <VerticalStackLayout
+        Padding="30">
+
+        <Border 
+            Stroke="Black"
+            StrokeThickness="1"
+            StrokeShape="RoundRectangle 12"
+            Padding="30">
+
+            <VerticalStackLayout
+                Spacing="10">
+
+                <Label 
+                    Text="Utwórz konto"
+                    FontSize="25"
+                    FontAttributes="Bold"
+                    VerticalOptions="Center" 
+                    HorizontalOptions="Center" 
+                    Margin="0,0,0,35"/>
+
+                <Entry 
+                    Placeholder="Nazwa użytkownika"/>
+
+                <Entry 
+                    IsPassword="True"
+                    Placeholder="Hasło"/>
+
+                <Entry 
+                    IsPassword="True"
+                    Placeholder="Powtórz hasło"/>
+
+                <HorizontalStackLayout
+                    HorizontalOptions="Center"
+                    Margin="0,20,0,0"
+                    Spacing="10">
+
+                    <Button 
+                        Padding="20,0,20,0"
+                        TextColor="Black"
+                        BackgroundColor="LightGray"
+                        Text="Kontynuuj"/>
+
+                    <Button
+                        Padding="20,0,20,0"
+                        TextColor="Black"
+                        BorderColor="Black"
+                        BorderWidth="0.5"
+                        BackgroundColor="White"
+                        Text="Wróć do loogowania"/>
+
+                </HorizontalStackLayout>
+            </VerticalStackLayout>
+        </Border>
+    </VerticalStackLayout>
+</ContentPage>

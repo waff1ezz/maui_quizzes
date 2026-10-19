@@ -1,3 +1,5 @@
 <Solution>
-  <Project Path="maui_quizzes/maui_quizzes.csproj" />
+  <Project Path="maui_quizzes/maui_quizzes.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
 </Solution>
