@@ -23,11 +23,13 @@
                     Margin="0,0,0,35"/>
 
                 <Entry 
-                    Placeholder="Nazwa użytkownika"/>
+                    Placeholder="Nazwa użytkownika"
+                    Text="{Binding Username}" />
 
                 <Entry 
                     IsPassword="True"
-                    Placeholder="Hasło"/>
+                    Placeholder="Hasło"
+                    Text="{Binding Password}" />
 
                 <HorizontalStackLayout
                     HorizontalOptions="Center"
@@ -38,7 +40,8 @@
                         Padding="20,0,20,0"
                         TextColor="Black"
                         BackgroundColor="LightGray"
-                        Text="Zaloguj się"/>
+                        Text="Zaloguj się"
+                        Clicked="Submit" />
 
                     <Button
                         Padding="20,0,20,0"
@@ -46,7 +49,8 @@
                         BorderColor="Black"
                         BorderWidth="0.5"
                         BackgroundColor="White"
-                        Text="Nie mam konta"/>
+                        Text="Nie mam konta"
+                        Clicked="NavigateToSignUpPage" />
 
                 </HorizontalStackLayout>
             </VerticalStackLayout>

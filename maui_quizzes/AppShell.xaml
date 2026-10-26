@@ -33,17 +33,24 @@
     <ShellContent
         ContentTemplate="{DataTemplate views:CreateQuizPage}"
         Shell.FlyoutItemIsVisible="False"
-        Route="CreateQuizPage" />
+        Route="CreateQuizPage"
+        Title="Utwórz nowy quiz" />
 
     <ShellContent
         ContentTemplate="{DataTemplate views:QuizSessionPage}"
         Shell.FlyoutItemIsVisible="False"
-        Route="QuizSessionPage" />
+        Route="QuizSessionPage" 
+        Title="Nazwa quizu"/>
 
     <ShellContent
         ContentTemplate="{DataTemplate views:UserSettingsPage}"
         Route="UserSettingsPage"
         Icon="settings.png"
         Title="Ustawienia" />
+
+    <MenuItem 
+        Text="Wyloguj się"
+        IconImageSource="exit.png"
+        Clicked="SignOut" />
 
 </Shell>

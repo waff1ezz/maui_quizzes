@@ -35,6 +35,7 @@
                         CornerRadius="8"
                         Grid.Column="1"
                         Source="play.png"
+                        Clicked="RunQuiz"
                         BackgroundColor="LightGray"/>
 
                 </Grid>

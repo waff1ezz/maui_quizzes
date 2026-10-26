@@ -2,11 +2,127 @@
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="maui_quizzes.Views.CreateQuizPage">
-    <VerticalStackLayout>
-        <Label 
-            Text="Welcome to .NET MAUI!"
-            VerticalOptions="Center" 
-            HorizontalOptions="Center" />
-        
+
+    <VerticalStackLayout
+        Padding="40"
+        Spacing="10">
+
+        <Border 
+            Stroke="Black"
+            StrokeThickness="1"
+            StrokeShape="RoundRectangle 12"
+            Padding="20">
+
+            <VerticalStackLayout>
+                <Label
+                    FontSize="18"
+                    FontAttributes="Bold"
+                    Text="Nazwa quizu" />
+
+                <Entry 
+                    Placeholder="Mój super quiz"/>
+            </VerticalStackLayout>
+        </Border>
+        <Border 
+            Stroke="Black"
+            StrokeThickness="1"
+            StrokeShape="RoundRectangle 12"
+            Padding="20">
+
+            <VerticalStackLayout>
+                <Grid
+                    ColumnDefinitions="*, Auto"
+                    ColumnSpacing="10"
+                    VerticalOptions="Center">
+
+                    <Label
+                        Grid.Column="0"
+                        FontSize="18"
+                        FontAttributes="Bold"
+                        Text="Pytania"
+                        VerticalOptions="Center" />
+
+                    <ImageButton
+                        Grid.Column="1"
+                        Source="plus.png"
+                        BackgroundColor="LightGray"
+                        CornerRadius="10"
+                        WidthRequest="36"
+                        HeightRequest="36"
+                        Padding="8"
+                        VerticalOptions="Center" />
+                </Grid>
+
+                <Border 
+                    Margin="0,20,0,0"
+                    Stroke="Black"
+                    StrokeThickness="1"
+                    StrokeShape="RoundRectangle 12"
+                    Padding="20">
+
+                    <VerticalStackLayout>
+                        <Editor
+                            AutoSize="TextChanges"
+                            Placeholder="Treść pytania" />
+
+                        <Grid 
+                            ColumnDefinitions="Auto, *"
+                            RowDefinitions="Auto,Auto,Auto,Auto">
+
+                            <RadioButton 
+                                Grid.Column="0"
+                                Grid.Row="0"
+                                GroupName="Question_1" 
+                                Value="0" />
+
+                            <Entry
+                                Grid.Column="1"
+                                Grid.Row="0"
+                                Placeholder="Odpowiedź A" />
+
+                            <RadioButton 
+                                Grid.Column="0"
+                                Grid.Row="1"
+                                GroupName="Question_1" 
+                                Value="0" />
+
+                            <Entry
+                                Grid.Column="1"
+                                Grid.Row="1"
+                                Placeholder="Odpowiedź B" />
+
+                            <RadioButton 
+                                Grid.Column="0"
+                                Grid.Row="2"
+                                GroupName="Question_1" 
+                                Value="0" />
+
+                            <Entry
+                                Grid.Column="1"
+                                Grid.Row="2"
+                                Placeholder="Odpowiedź C" />
+
+                            <RadioButton 
+                                Grid.Column="0"
+                                Grid.Row="3"
+                                GroupName="Question_1" 
+                                Value="0" />
+
+                            <Entry
+                                Grid.Column="1"
+                                Grid.Row="3"
+                                Placeholder="Odpowiedź D" />
+                        </Grid>
+                    </VerticalStackLayout>
+                </Border>
+            </VerticalStackLayout>
+        </Border>
+        <Button
+            CornerRadius="12"
+            BackgroundColor="LightGray"
+            BorderWidth="1"
+            BorderColor="Black"
+            Text="Utwórz quiz"
+            TextColor="Black"/>
     </VerticalStackLayout>
 </ContentPage>

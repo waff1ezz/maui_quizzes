@@ -23,15 +23,18 @@
                     Margin="0,0,0,35"/>
 
                 <Entry 
-                    Placeholder="Nazwa użytkownika"/>
+                    Placeholder="Nazwa użytkownika"
+                    Text="{Binding Username}"/>
 
                 <Entry 
                     IsPassword="True"
-                    Placeholder="Hasło"/>
+                    Placeholder="Hasło"
+                    Text="{Binding Password}"/>
 
                 <Entry 
                     IsPassword="True"
-                    Placeholder="Powtórz hasło"/>
+                    Placeholder="Powtórz hasło"
+                    Text="{Binding RepeatedPassword}"/>
 
                 <HorizontalStackLayout
                     HorizontalOptions="Center"
@@ -42,7 +45,8 @@
                         Padding="20,0,20,0"
                         TextColor="Black"
                         BackgroundColor="LightGray"
-                        Text="Kontynuuj"/>
+                        Text="Kontynuuj"
+                        Clicked="Submit" />
 
                     <Button
                         Padding="20,0,20,0"
@@ -50,7 +54,8 @@
                         BorderColor="Black"
                         BorderWidth="0.5"
                         BackgroundColor="White"
-                        Text="Wróć do loogowania"/>
+                        Text="Wróć do loogowania"
+                        Clicked="NavigateToSignInPage" />
 
                 </HorizontalStackLayout>
             </VerticalStackLayout>

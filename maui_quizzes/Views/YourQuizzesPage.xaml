@@ -3,8 +3,16 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="maui_quizzes.Views.YourQuizzesPage">
     <VerticalStackLayout
-        Spacing="30"
+        Spacing="10"
         Padding="40">
+
+        <Button 
+            Grid.Row="0"
+            Grid.Column="0"
+            Grid.ColumnSpan="2"
+            Text="Utwórz nowy quiz" 
+            BackgroundColor="Gray" 
+            Clicked="NavigateToCreateQuizPage" />
 
         <Border 
             Stroke="Black"
