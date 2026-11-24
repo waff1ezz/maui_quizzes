@@ -1,4 +1,6 @@
+using maui_quizzes.Core;
 using System.ComponentModel;
+using maui_quizzes.Services;
 
 namespace maui_quizzes.Views;
 
@@ -19,7 +21,16 @@ public partial class SignInPage : ContentPage
 
 	public async void Submit(object sender, EventArgs e)
 	{
-		await Shell.Current.GoToAsync("//TakeQuizPage");
+        var user = await Database.FetchUser(Data.Username, Data.Password);
+        if (user == null)
+        {
+            await DisplayAlertAsync("Błąd!", "Niepoprawna nazwa użytkownika lub hasło.", "OK");
+            return;
+        }
+
+        State.CurrentUser = user;
+
+        await Shell.Current.GoToAsync("//TakeQuizPage");
 	}
 
     /* *** */

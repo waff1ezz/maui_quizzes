@@ -1,4 +1,6 @@
 ﻿using Microsoft.Extensions.Logging;
+using SQLite;
+using maui_quizzes.Services;
 
 namespace maui_quizzes {
     public static class MauiProgram {
@@ -12,8 +14,11 @@ namespace maui_quizzes {
                 });
 
 #if DEBUG
-    		builder.Logging.AddDebug();
+            builder.Logging.AddDebug();
 #endif
+
+
+            Database.Init();
 
             return builder.Build();
         }

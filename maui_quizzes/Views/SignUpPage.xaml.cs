@@ -1,3 +1,4 @@
+using maui_quizzes.Services;
 using System.ComponentModel;
 
 namespace maui_quizzes.Views;
@@ -16,9 +17,15 @@ public partial class SignUpPage : ContentPage
         Shell.Current.GoToAsync("//SignInPage");
     }
 
-    public void Submit(object sender, EventArgs e)
+    public async void Submit(object sender, EventArgs e)
     {
-        Shell.Current.GoToAsync("//TakeQuizPage");
+        if (Data.Password != Data.RepeatedPassword)
+        {
+            await DisplayAlertAsync("Błąd!", "Hasło i potwierdzenie hasła nie są zgodne.", "OK");
+        }
+
+        await Database.CreateUser(Data.Username, Data.Password);
+        await Shell.Current.GoToAsync("//SignInPage");
     }
 
     /* *** */

@@ -3,43 +3,45 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="maui_quizzes.Views.TakeQuizPage">
 
-    <VerticalStackLayout
-        Padding="40">
+    <VerticalStackLayout Padding="40">
 
-        <Border 
+        <Border
             Stroke="Black"
             StrokeThickness="1"
             StrokeShape="RoundRectangle 12"
             Padding="20">
 
-            <VerticalStackLayout
-                Spacing="15">
+            <VerticalStackLayout Spacing="15">
 
                 <Label
                     FontSize="18"
                     FontAttributes="Bold"
                     Text="Podaj kod quizu" />
 
-                <Grid 
+                <Grid
                     ColumnDefinitions="*, Auto"
                     ColumnSpacing="20">
-                    
-                    <Entry 
+
+                    <Entry
+                        x:Name="QuizCodeEntry"
                         Grid.Column="0"
-                        Placeholder="12345" 
-                        MaxLength="5"
-                        Keyboard="Numeric" />
+                        Placeholder="AB12CD34"
+                        MaxLength="8"
+                        Keyboard="Text"
+                        CharacterSpacing="2" />
 
                     <ImageButton
+                        x:Name="RunButton"
                         Padding="8"
                         CornerRadius="8"
                         Grid.Column="1"
                         Source="play.png"
                         Clicked="RunQuiz"
-                        BackgroundColor="LightGray"/>
+                        BackgroundColor="LightGray" />
 
                 </Grid>
             </VerticalStackLayout>
         </Border>
+
     </VerticalStackLayout>
 </ContentPage>

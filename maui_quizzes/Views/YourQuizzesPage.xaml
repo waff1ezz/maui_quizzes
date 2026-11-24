@@ -2,52 +2,21 @@
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="maui_quizzes.Views.YourQuizzesPage">
-    <VerticalStackLayout
-        Spacing="10"
-        Padding="40">
 
-        <Button 
-            Grid.Row="0"
-            Grid.Column="0"
-            Grid.ColumnSpan="2"
-            Text="Utwórz nowy quiz" 
-            BackgroundColor="Gray" 
-            Clicked="NavigateToCreateQuizPage" />
+    <ScrollView>
+        <VerticalStackLayout
+            Spacing="10"
+            Padding="40">
 
-        <Border 
-            Stroke="Black"
-            StrokeThickness="1"
-            StrokeShape="RoundRectangle 12"
-            Padding="20">
+            <Button
+                Text="Utwórz nowy quiz"
+                BackgroundColor="Gray"
+                Clicked="NavigateToCreateQuizPage" />
 
-            <Grid ColumnDefinitions="*, Auto">
-                <VerticalStackLayout
-                    Grid.Column="0">
-                    
-                    <Label 
-                        Text="Dodawanie"
-                        FontAttributes="Bold"
-                        FontSize="20" 
-                        Margin="0,0,0,10"/>
+            <VerticalStackLayout
+                x:Name="QuizzesContainer"
+                Spacing="10" />
 
-                    <Label
-                        Text="Kod quizu: 12345"/>
-
-                    <Label
-                        Text="Otwarcia: 0"/>
-
-                    <Label
-                        Text="Utworzono: 19/10/2025"/>
-                </VerticalStackLayout>
-                <ImageButton
-                    Padding="8"
-                    CornerRadius="8"
-                    Grid.Column="1"
-                    VerticalOptions="Start"
-                    Source="sliders_horizontal.png"
-                    BackgroundColor="LightGray"/>
-            </Grid>
-        </Border>
-
-    </VerticalStackLayout>
+        </VerticalStackLayout>
+    </ScrollView>
 </ContentPage>

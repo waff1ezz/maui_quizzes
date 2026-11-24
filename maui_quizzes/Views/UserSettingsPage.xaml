@@ -2,10 +2,10 @@
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="maui_quizzes.Views.UserSettingsPage">
-    <VerticalStackLayout
-        Padding="40">
-        
-        <Border 
+
+    <VerticalStackLayout Padding="40">
+
+        <Border
             Stroke="Black"
             StrokeThickness="1"
             StrokeShape="RoundRectangle 12"
@@ -14,34 +14,42 @@
             <Grid
                 RowSpacing="20"
                 ColumnSpacing="10"
-                RowDefinitions="*,*"
-                ColumnDefinitions="*, Auto">
+                RowDefinitions="Auto,Auto"
+                ColumnDefinitions="*,Auto">
 
-                <Entry 
+                <Entry
+                    x:Name="UsernameEntry"
                     Grid.Column="0"
                     Grid.Row="0"
-                    Placeholder="Nowa nazwa użytkownika" />
+                    Placeholder="Nowa nazwa użytkownika"
+                    MaxLength="30" />
 
-                <Button 
+                <Button
                     Grid.Column="1"
                     Grid.Row="0"
-                    Padding="20,0,20,0"
+                    Padding="20,0"
                     TextColor="Black"
                     BackgroundColor="LightGray"
-                    Text="Zmień" />
+                    Text="Zmień"
+                    Clicked="OnChangeUsernameClicked" />
 
-                <Entry 
+                <Entry
+                    x:Name="PasswordEntry"
                     Grid.Column="0"
                     Grid.Row="1"
-                    Placeholder="Nowe hasło" />
+                    Placeholder="Nowe hasło"
+                    IsPassword="True"
+                    MaxLength="128" />
 
-                <Button 
+                <Button
                     Grid.Column="1"
                     Grid.Row="1"
-                    Padding="20,0,20,0"
+                    Padding="20,0"
                     TextColor="Black"
                     BackgroundColor="LightGray"
-                    Text="Zmień" />         
+                    Text="Zmień"
+                    Clicked="OnChangePasswordClicked" />
+
             </Grid>
         </Border>
     </VerticalStackLayout>
